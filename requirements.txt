@@ -1,0 +1,10 @@
+streamlit==1.41.1
+pydantic
+python-dotenv
+requests
+beautifulsoup4
+trafilatura
+ddgs
+openai
+markdown
+reportlab
